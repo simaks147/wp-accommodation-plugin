@@ -1,0 +1,43 @@
+.simaks-plugin-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  .simaks-plugin-archive {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+
+  article {
+    background-color: #fff;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    img {
+      height: auto !important;
+      display: block;
+    }
+  }
+
+  .filter-property {
+    margin-bottom: 40px;
+
+    h2 {
+      margin-bottom: 20px;
+    }
+  }
+
+  .add-property-form {
+    margin: 40px 0;
+
+    p {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+    }
+  }
+}
